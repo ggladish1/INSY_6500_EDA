@@ -1,0 +1,4 @@
+C:/Users/gglad/Documents/Community[[:space:]]Nephrology[[:space:]]Data[[:space:]]exploration.pptx filter=lfs diff=lfs merge=lfs -text
+C:/Users/gglad/Documents/Community[[:space:]]Nephrology[[:space:]]Data[[:space:]]exploration.mp4 filter=lfs diff=lfs merge=lfs -text
+*.pptx filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
